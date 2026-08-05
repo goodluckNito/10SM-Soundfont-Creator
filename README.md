@@ -7,6 +7,8 @@ Kontakt, sforzando, or anything else that reads SoundFonts.
 **This repo contains no audio.** You build the soundfont from the game on your own machine.
 [Why](#why-the-samples-arent-in-this-repo).
 
+Wanna remake some 10 Second Mixtape songs? Check out [Mixtape 2 MIDI](https://skltn.boo/mixtape2midi.html) where you can download the MIDI for songs!
+
 ## Requirements
 
 - The game installed — the demo is free on
