@@ -1,0 +1,9 @@
+# Required
+UnityPy>=1.20      # read data.unity3d; also pulls in fmod_toolkit, the default audio decoder
+soundfile>=0.12    # decode Ogg/WAV (bundles libsndfile)
+numpy>=1.21
+
+# Optional
+fsb5>=1.0          # fallback audio decoder, only used if the fmod route fails. Needs
+                   # libogg/libvorbis/libvorbisenc present, which is normal on Linux and
+                   # macOS but usually missing on Windows.
