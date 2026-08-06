@@ -1,4 +1,4 @@
-# 10SM Soundfont Creator
+# 10 Second Mixtape Soundfont Creator
 
 Builds a SoundFont from your own copy of [10 Second Mixtape](https://www.10secondmixtape.xyz/) —
 every instrument and drum kit in the game, as a 60-preset `.sf2` you can load in FL Studio,
